@@ -1,0 +1,14 @@
+node_modules/
+.next/
+__pycache__/
+*.pyc
+venv/
+.env
+.DS_Store
+NC-backend/venv/
+NC-frontend/node_modules/
+NC-frontend/.next/
+NC-backend/__pycache__/
+*.log
+.venv/
+NC-backend/.venv/

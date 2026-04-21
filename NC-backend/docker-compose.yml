@@ -1,0 +1,16 @@
+services:
+  neurocompiler-backend:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      # Keep this configurable for frontend integration
+      - CORS_ALLOW_ORIGINS=http://localhost:3000
+      - COMPILER_GYM_CACHE=/opt/compiler_gym
+    volumes:
+      - compiler_gym_cache:/opt/compiler_gym
+
+volumes:
+  compiler_gym_cache:
+
+

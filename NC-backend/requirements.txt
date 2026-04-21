@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+compiler-gym==0.2.5
+pydantic
+python-multipart
+numpy<2.0.0
